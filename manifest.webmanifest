@@ -1,0 +1,22 @@
+{
+  "name": "FreeLabel Studio — 網頁版連續標籤列印設計器",
+  "short_name": "FreeLabel",
+  "description": "在瀏覽器設計與列印連續標籤。",
+  "lang": "zh-Hant",
+  "id": "/freelabel/",
+  "start_url": "/freelabel/",
+  "scope": "/freelabel/",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
